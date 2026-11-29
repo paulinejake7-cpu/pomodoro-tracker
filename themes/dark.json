@@ -1,0 +1,15 @@
+{
+  "name": "Тёмная",
+  "colors": {
+    "bg": "#1e1f22",
+    "card": "#2b2d31",
+    "text": "#e6e3df",
+    "accent": "#ff6b57",
+    "bg2": "#35373c",
+    "border": "#44464d",
+    "muted": "#9b9aa3",
+    "green": "#4cc38a",
+    "blue": "#5aa0e6",
+    "over": "#ff6b5e"
+  }
+}
